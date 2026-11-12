@@ -1,3 +1,3 @@
 # mycv
 This hosts my personal website.
-Last updated 2026 May.
+Last updated 2026 October.
