@@ -131,6 +131,16 @@ a:hover {
   color: #ffffff;
 }
 
+.name2 {
+  /*font-family: 'Dancing Script', cursive;*/
+  color: #ffffff;
+  font-family: 'Architects Daughter', cursive;
+  font-size: 2rem;
+  font-weight: normal;
+  width: 70%;
+  margin: auto;
+}
+
 .pdficon {
   height: 30px;
   width: 30px;
@@ -225,6 +235,11 @@ a:hover {
 .sk1 {
   position: relative;
   right: 30px;
+}
+
+.sk2 {
+  position: relative;
+  right: 28px;
 }
 
 .web {
