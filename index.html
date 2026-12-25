@@ -3,13 +3,15 @@
 
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SAMEEK BHATTACHARYA</title>
 
-  <link rel="stylesheet" href="css/styles.css?v=20261111">
+  <link rel="stylesheet" href="css/styles.css?v=20261224">
+  <script src="js/effects.js?v=20261224" defer></script>
   <link rel="icon" href="favicon.ico">
 
   <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Courier+Prime&family=Dancing+Script:wght@500&family=Indie+Flower&family=Noto+Sans+SC:wght@300&display=swap" rel="stylesheet">
-    
+
   <!-- Font names :
 font-family: 'Architects Daughter', cursive;
 font-family: 'Courier Prime', monospace;
@@ -25,10 +27,11 @@ font-family: 'Noto Sans SC', sans-serif;
   <div class="top-container">
 
     <div class="topnav">
-      <img class="tm" src="images/icon.png" alt="">
+      <img class="tm" src="images/icon.png" alt="Image not loaded">
       <a href="#interest">Interest Areas</a>
       <a href="#research">Research Work</a>
       <a href="#work">Work Experience</a>
+      <a href="#projects">Projects</a>
       <a href="#education">Education</a>
       <a href="#awards">Awards</a>
       <a href="#hobby">Hobbies</a>
@@ -43,17 +46,22 @@ font-family: 'Noto Sans SC', sans-serif;
       <p class="bio">Research Assistant | Data Scientist | System Engineer | Teaching Assistant</p>
       <p class="bio">Masters in Artificial Intelligence | B.Tech in Computer Science & Engineering</p>
       <p class="bio">Black Belt in Kyokushin Karate</p>
-      <img class="mypic" src="images/sam_Dec_2025.jpeg" alt="">
+      <img class="mypic" src="images/sam_Dec_2025.jpeg" alt="Image not loaded">
     </div>
 
   </div>
 
   <div class="middle-container">
     <div class="profile">
-      
+
       <h2 class="hello">Hello !</h2>
       <p class="bio2"><strong>I am an enthusiast and lover of AI and technology. Inclined towards music, fitness and games as well. Travelling the world and trying new food play a vital role in my life.</strong></p>
-      <a class="btn" href="https://drive.google.com/file/d/1rR8FSBCzJ91EHBiIt8iiR2hW0vPe17q-/view?usp=drive_link">Curriculum Vitae</a>
+      <div class="profile-social">
+        <a href="https://www.linkedin.com/in/sameek-bhattacharya-9baa32156/" target="_blank" rel="noopener"><img src="images/linkedin.png" alt="Image not loaded"></a>
+        <a href="https://github.com/4sameek4" target="_blank" rel="noopener"><img src="images/github.png" alt="Image not loaded"></a>
+      </div>
+      <!-- To update the resume: replace Sameek_Bhattacharya_Resume.pdf in the project root with the new file (same name), then commit and push. -->
+      <a class="btn" href="Sameek_Bhattacharya_Resume.pdf" target="_blank" rel="noopener">Curriculum Vitae</a>
     </div>
 
 
@@ -63,10 +71,10 @@ font-family: 'Noto Sans SC', sans-serif;
 
 
       <div class="skill-row" id="interest">
-        <img class="edu2" src="images/interests.png" alt="">
+        <img class="edu2" src="images/interests.png" alt="Image not loaded">
         <h3>Areas of Interest</h3>
         <p>
-        I am highly interested in exploring the field of <b>Artificial Intelligence</b>, with a strong focus on how data forms the foundation of intelligent systems. My interests include <b>data science</b>, where I aim to extract meaningful insights from data, and implement <b>machine learning and deep learning</b>, which enable prediction, visualization and decision-making. Within AI, I am particularly drawn to <b>adversarial machine learning, computer vision,</b> and <b>audio signal processing</b>, with an emphasis on building reliable and perceptive models. Additionally, my interest in <b>robotics</b> centers on translating data-driven intelligence into physical action, allowing intelligent systems to interact autonomously with the real world.
+        I am highly interested in exploring the field of <b>Artificial Intelligence</b>, with a strong focus on how data forms the foundation of intelligent systems. My interests include <b>data science</b>, where I aim to extract meaningful insights from data, and implement <b>machine learning and deep learning</b>, which enable prediction, visualization and decision-making. Within AI, I am drawn to applications of<b>machine learning, computer vision,</b> and <b>audio signal processing</b>, with an emphasis on building reliable and perceptive models. Additionally, my interest in <b>robotics</b> centers on translating data-driven intelligence into physical action, allowing intelligent systems to interact autonomously with the real world.
         </p>
         <p>
         I am also interested in getting myself immersed in the astounding and harmonious world of <b>Physics</b>, <b>Mathematics</b> and <b>Music</b>.
@@ -75,57 +83,75 @@ font-family: 'Noto Sans SC', sans-serif;
 
 
       <div class="skill-row" id="research">
-        <img class="web" src="images/researchlogo.png" alt="">
+        <img class="web" src="images/researchlogo.png" alt="Image not loaded">
         <h3>Publication</h3>
-        <p>
         <ul>
-          <li><strong>Exploiting Neural Audio Codec Latents for Adversarial Audio Attacks</strong> - <b><i>Interspeech 2026</i></b></li>
-          <a class="btn1" href="https://www.isca-archive.org/interspeech_2026/bhattacharya26b_interspeech.html">Read the Paper</a>
-          <li><strong>Analysis of DNA Cryptography's Improvements for the Modeling of Secured Corpus</strong> - <b><i>ECB 2023</i></b></li>
-          <a class="btn1" href="https://www.researchgate.net/publication/373755830_ANALYSIS_OF_DNA_CRYPTOGRAPHY'S_IMPROVEMENTS_FOR_THE_MODELING_OF_SECURED_CORPUS">Read the Paper</a>
-          <li><strong>Finding a baseline machine learning model in Sci-Kit learn package in terms of accuracy and efficiency</strong> - <b><i>IEEE 2021</i></b></li>
-          <a class="btn1" href="https://ieeexplore.ieee.org/document/9686536">Read the Paper</a>
+          <li><strong>Exploiting Neural Audio Codec Latents for Adversarial Audio Attacks</strong> - <b><i>Interspeech 2026</i></b>
+            <a class="btn1" href="https://www.isca-archive.org/interspeech_2026/bhattacharya26b_interspeech.html">Paper Link</a>
+          </li>
+          <li><strong>Analysis of DNA Cryptography's Improvements for the Modeling of Secured Corpus</strong> - <b><i>ECB 2023</i></b>
+            <a class="btn1" href="https://www.researchgate.net/publication/373755830_ANALYSIS_OF_DNA_CRYPTOGRAPHY'S_IMPROVEMENTS_FOR_THE_MODELING_OF_SECURED_CORPUS">Paper Link</a>
+          </li>
+          <li><strong>Finding a baseline machine learning model in Sci-Kit learn package in terms of accuracy and efficiency</strong> - <b><i>IEEE 2021</i></b>
+            <a class="btn1" href="https://ieeexplore.ieee.org/document/9686536">Paper Link</a>
+          </li>
         </ul>
-        </p>
       </div>
 
 
       <div class="skill-row" id="work">
-        <img class="edu1" src="images/Job.png" alt="">
+        <img class="edu1" src="images/Job.png" alt="Image not loaded">
         <h3>Work Experience</h3>
-        <p>
-          <ul>
-            <li><b>University of North Texas</b> - 2025-2026
-              <ul class = "sublist">
-                <li>Research Assistant @ <a class="sk2" href="https://vcbsl.github.io/lab-website">VCBSL</a><i>(Current)</i></li>
-                <li>Teaching Assistant <i>(Fall 2026 - NLP | Spring 2026 - Introduction to AI | Fall 2025 - Computer Science I)</i></li>
-                <li>Data Scientist Intern <i>(2025)</i></li>
-              </ul>
-            </li>
-            <li><b>Institute of Engineering and Management</b> - Research Assistant <i>(2023 - 2024)</i></li>
-            <li><b>TATA Consultancy Services</b> - System Engineer <i>(2021 - 2022)</i></li>
-            <li><b>Oyama Fitness Dojo</b> - Assistant Instructor <i>(Kyokushin - 1st Dan Black Belt)</i></li>
-            <li><b>Kolkata Robotics Society</b> - Co-Founder <i>(2017 - 2020) - (Community Service - Non-profit Organisation)</i></li>
-          </ul>
-          </p>
+        <ul>
+          <li><b>University of North Texas</b> - 2025-2026
+            <ul class="sublist">
+              <li>Research Assistant @ <a href="https://vcbsl.github.io/lab-website">VCBSL</a><i>(Current)</i></li>
+              <li>Teaching Assistant <i>(Fall 2026 - NLP | Spring 2026 - Introduction to AI | Fall 2025 - Computer Science I)</i></li>
+              <li>Data Scientist Intern <i>(2025)</i></li>
+            </ul>
+          </li>
+          <li><b>Institute of Engineering and Management</b> - Research Assistant <i>(2023 - 2024)</i></li>
+          <li><b>TATA Consultancy Services</b> - System Engineer <i>(2021 - 2022)</i></li>
+          <li><b>Oyama Fitness Dojo</b> - Assistant Instructor <i>(Kyokushin - 1st Dan Black Belt)</i></li>
+          <li><b>Kolkata Robotics Society</b> - Co-Founder <i>(2017 - 2020) - (Community Service - Non-profit Organisation)</i></li>
+        </ul>
+      </div>
+
+
+      <div class="skill-row" id="projects">
+        <!-- Section image: add the file as images/projects.png -->
+        <img class="proj" src="images/projects.png" alt="Image not loaded">
+        <h3>Projects</h3>
+        <ul>
+          <!-- To add a project, copy one <li> line below and change the GitHub link and the heading -->
+          <li><a class="proj-link" href="https://github.com/4sameek4/Gemini_Interactive_Q-A_RAG-Normal" target="_blank" rel="noopener">Gemini Interactive Q&amp;A System with Retrieval-Augmented Generation (RAG)</a></li>
+          <li><a class="proj-link" href="https://github.com/4sameek4/YourJobs" target="_blank" rel="noopener">YourJobs : Job Application Tracker Desktop Widget</a></li>
+          <li><a class="proj-link" href="https://github.com/4sameek4/EasyChords" target="_blank" rel="noopener">EasyChords : Offline Piano Chord Player for Any Musical Scale</a></li>
+          <li><a class="proj-link" href="https://github.com/4sameek4/ISICSkinCancerDetection" target="_blank" rel="noopener">Skin Cancer Classification using Deep Learning (ISIC Dataset)</a></li>
+          <li><a class="proj-link" href="https://github.com/4sameek4/SolarPanel_vs_UVSensor" target="_blank" rel="noopener">Self-Sustaining Wearable for Sun Exposure Monitoring : Solar Panel vs UV Sensor</a></li>
+          <li><a class="proj-link" href="https://github.com/4sameek4/RedditCommentEngagement" target="_blank" rel="noopener">Reddit Comment Engagement and Sentiment Classification using NLP</a></li>
+          <li><a class="proj-link" href="https://github.com/4sameek4/AutomatedEssayScoringAnalysis" target="_blank" rel="noopener">Automated Essay Scoring using Machine Learning : Classification vs Regression</a></li>
+          <li><a class="proj-link" href="https://github.com/4sameek4/SpaceshipTitanic" target="_blank" rel="noopener">Spaceship Titanic : Passenger Outcome Prediction (Kaggle)</a></li>
+          <li><a class="proj-link" href="https://github.com/4sameek4/basicFGSM" target="_blank" rel="noopener">FGSM Adversarial Attack on MNIST using a CNN</a></li>
+          <li><a class="proj-link" href="https://github.com/4sameek4/CaliforniaHousingPrice" target="_blank" rel="noopener">California Housing Price Prediction using Regression Models</a></li>
+          <li><a class="proj-link" href="https://github.com/4sameek4/HousePricePrediction" target="_blank" rel="noopener">House Price Prediction with Advanced Regression Techniques (Kaggle)</a></li>
+        </ul>
       </div>
 
 
       <div class="skill-row" id="education">
-        <img class="web" src="images/Education.png" alt="">
+        <img class="web float-left" src="images/Education.png" alt="Image not loaded">
         <h3>Education</h3>
-        <p>
-          <ul>
-            <li><b>Master of Science<i>(Thesis)</i></b> - <i><u>Artificial Intelligence</u> (Specialization - Audio Adversarial Machine Learning)</i> - University of North Texas, TX, USA - <i><b>MS Distinguished Scholar</b></i></li>
-            <li><b>Bachelor of Technology</b> - <i><u>Computer Science & Engineering</u></i> - University of Engineering and Management, WB, India</li>
-            <li><b>ICSE</b> - <i><u>Standard 10 + 2</u></i> - Mansur Habibullah Memorial School, WB, India</li>
-          </ul>
-          </p>
+        <ul>
+          <li><b>Master of Science<i>(Thesis)</i></b> - <i><u>Artificial Intelligence</u> (Specialization - Audio Adversarial Machine Learning)</i> - University of North Texas, TX, USA - <i><b>MS Distinguished Scholar</b></i></li>
+          <li><b>Bachelor of Technology</b> - <i><u>Computer Science & Engineering</u></i> - University of Engineering and Management, WB, India</li>
+          <li><b>ICSE</b> - <i><u>Standard 10 + 2</u></i> - Mansur Habibullah Memorial School, WB, India</li>
+        </ul>
       </div>
 
 
       <div class="skill-row" id="awards">
-        <img class="hob" src="images/awards.png" alt="">
+        <img class="hob float-right" src="images/awards.png" alt="Image not loaded">
         <h3>Awards and Achievements</h3>
 
         <ul>
@@ -143,15 +169,15 @@ font-family: 'Noto Sans SC', sans-serif;
       </div>
 
       <div class="skill-row" id="hobby">
-        <img class="web2" src="images/hobby.JPG" alt="">
+        <img class="web2 float-left" src="images/hobby.JPG" alt="Image not loaded">
         <h3>Hobbies</h3>
 
         <ul>
           <li>Practicing Karate Techniques</li>
           <li>Innovative Tech Projects</li>
-          <li><a class="sk1" href="https://www.facebook.com/media/set/?set=a.1702516913236570&type=3">Singing And Writing Songs</a></li>
-          <li><a class="sk1" href="https://www.youtube.com/channel/UCZqnruPWzA_g2OSNiux_3tg">Playing Games</a></li>
-          <li><a class="sk1" href="https://www.youtube.com/channel/UCFbQ8LDLfpDO7aLviUoXALA">Exploring New Food</a></li>
+          <li><a href="https://www.facebook.com/media/set/?set=a.1702516913236570&type=3">Singing And Writing Songs</a></li>
+          <li><a href="https://www.youtube.com/channel/UCZqnruPWzA_g2OSNiux_3tg">Playing Games</a></li>
+          <li><a href="https://www.youtube.com/channel/UCFbQ8LDLfpDO7aLviUoXALA">Exploring New Food</a></li>
           <li>Playing Outdoor Games</li>
           <li>Traveling</li>
           <li>Watching Movies</li>
@@ -165,7 +191,7 @@ font-family: 'Noto Sans SC', sans-serif;
     <div class="contact-me" id="footer">
       <p class="bio3"><strong><i>"We are often caged by our own underestimation of ourselves."<br>- Sameek Bhattacharya</i></strong></p>
       <h2 class="in-touch">Get In Touch</h2>
-      <img class="chat" src="images/chat.png" alt="">
+      <img class="chat" src="images/chat.png" alt="Image not loaded">
       <h3 class="in-touch">Wanna Talk To Me ?</h3>
       <a class="btn" href="mailto:sameek.official@gmail.com">CONTACT ME</a>
       <br><br>
@@ -173,11 +199,11 @@ font-family: 'Noto Sans SC', sans-serif;
   </div>
 
   <div class="bottom-container">
-    <a class="footer-link" href="https://www.linkedin.com/in/sameek-bhattacharya-9baa32156/"><img class="linkedin" src="images/linkedin.png" alt=""></a>
-    <a class="footer-link" href="https://github.com/4sameek4"><img class="github" src="images/github.png" alt=""></a>
-    <a class="footer-link" href="https://www.facebook.com/4sameek4"><img class="facebook" src="images/facebook.png" alt=""></a>
+    <a class="footer-link" href="https://www.linkedin.com/in/sameek-bhattacharya-9baa32156/"><img class="linkedin" src="images/linkedin.png" alt="Image not loaded"></a>
+    <a class="footer-link" href="https://github.com/4sameek4"><img class="github" src="images/github.png" alt="Image not loaded"></a>
+    <a class="footer-link cv-badge" href="Sameek_Bhattacharya_Resume.pdf" target="_blank" rel="noopener" title="Curriculum Vitae">CV</a>
     <p class="copyright"><strong>© 2020 SAMEEK BHATTACHARYA</strong></p>
-    <p class="copyright1"><i>Last Updated October 2026</i></p>
+    <p class="copyright1"><i>Last Updated December 2026</i></p>
   </div>
 
 </body>

@@ -3,6 +3,12 @@
   text-align: center;
   font-family: 'Noto Sans SC', sans-serif;
   background-color: #ffffff;
+  overflow-x: hidden; /* fallback for older browsers */
+  overflow-x: clip;   /* zooming sections never add a sideways scrollbar */
+}
+
+img {
+  max-width: 100%;
 }
 
 /*----------------------------------------------------------------------------------*/
@@ -17,22 +23,22 @@ ul {
   margin-left: 20px;
   padding-left: 0;
   text-align: left;
+  display: flow-root; /* keeps the arrows aligned when the list runs past a floated image */
 }
 
 .sublist li {
   position: relative;
-  padding-left: 26px; /* space for the arrow */
+  padding-left: 30px; /* space for the arrow */
   text-align: left;
 }
 
 .sublist li::before {
-  content: "➔ "; /* arrow */
-  position: relative;
+  content: "➔"; /* arrow */
+  position: absolute; /* hanging indent: wrapped lines align with the text, not the arrow */
   left: 0;
   top: 0.1em;
   color: #000000;
   font-weight: 600;
-  margin-right: 10px;
 }
 
 p {
@@ -62,7 +68,6 @@ h3 {
 
 a {
   color: #007396;
-  margin: 10px 30px;
 }
 
 a:hover {
@@ -78,11 +83,11 @@ a:hover {
   position: relative;
   padding-top: 5px;
   background-image: url(aa.jpg);
-  background-size: 100% 100%;
+  background-size: cover;
+  background-position: center;
 }
 
 .tm {
-  float: left;
   height: 40px;
   width: 44px;
   border-radius: 45%;
@@ -91,19 +96,21 @@ a:hover {
   margin-right: 0.01%;
 }
 
-/* Add a black background color to the top navigation */
+/* Navigation bar */
 .topnav {
   background-color: #a6ffff;
-  overflow: hidden;
   opacity: 75%;
   width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
 }
 
 /* Style the links inside the navigation bar */
 .topnav a {
-  float: left;
   color: #000000;
   text-align: center;
+  margin: 10px 30px;
   padding: 8px 4px;
   text-decoration: none;
   font-size: 16px;
@@ -132,19 +139,12 @@ a:hover {
 }
 
 .name2 {
-  /*font-family: 'Dancing Script', cursive;*/
   color: #ffffff;
   font-family: 'Architects Daughter', cursive;
   font-size: 2rem;
   font-weight: normal;
   width: 70%;
   margin: auto;
-}
-
-.pdficon {
-  height: 30px;
-  width: 30px;
-  margin-top: 5px;
 }
 
 .bio {
@@ -154,10 +154,6 @@ a:hover {
   color: #97ff18;
   width: 70%;
   margin: auto;
-}
-
-.gr {
-  width: 100%;
 }
 
 /*----------------------------------------------------------------------------------*/
@@ -179,6 +175,7 @@ a:hover {
 .mypic {
   height: 210px;
   width: 240px;
+  object-fit: cover;
   border-radius: 60%;
   margin-top: 10px;
   margin-bottom: 15px;
@@ -206,19 +203,12 @@ a:hover {
   width: 65%;
   margin: 15px auto 45px auto;
   text-align: left;
+  display: flow-root; /* keeps each row's floated image inside its own row */
 }
 
 .edu1 {
   width: 25%;
   height: 150px;
-  border-radius: 40%;
-  float: left;
-  margin-right: 50px;
-}
-
-.edu {
-  width: 25%;
-  height: 180px;
   border-radius: 40%;
   float: left;
   margin-right: 50px;
@@ -230,16 +220,6 @@ a:hover {
   border-radius: 40%;
   float: left;
   margin-right: 50px;
-}
-
-.sk1 {
-  position: relative;
-  right: 30px;
-}
-
-.sk2 {
-  position: relative;
-  right: 28px;
 }
 
 .web {
@@ -259,14 +239,6 @@ a:hover {
   margin-bottom: 10px;
 }
 
-.project {
-  width: 25%;
-  border-radius: 40%;
-  float: left;
-  margin-right: 50px;
-  height: 170px;
-}
-
 .hob {
   width: 25%;
   height: 190px;
@@ -276,97 +248,127 @@ a:hover {
   margin-bottom: 10px;
 }
 
+.proj {
+  width: 25%;
+  height: 170px;
+  border-radius: 20%;
+  float: right;
+  margin-left: 50px;
+}
+
+.proj-link {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.proj-link:hover {
+  text-decoration: underline;
+}
+
+/* Short list: keep it in one column beside the image instead of wrapping under it */
+#hobby ul {
+  display: flow-root;
+}
+
+/* Side overrides: keep the images alternating left/right down the page */
+.float-left {
+  float: left;
+  margin-left: 0;
+  margin-right: 50px;
+}
+
+.float-right {
+  float: right;
+  margin-right: 0;
+  margin-left: 50px;
+}
+
+/* LinkedIn / GitHub icons above the CV button */
+.profile-social {
+  margin-top: 14px;
+}
+
+.profile-social a {
+  display: inline-block;
+  margin: 0 10px;
+  transition: transform 0.2s ease-out;
+}
+
+.profile-social a:hover {
+  transform: scale(1.15);
+  opacity: 100%;
+}
+
+.profile-social img {
+  height: 36px;
+  width: 36px;
+  border-radius: 50%;
+  display: block;
+}
+
 .chat {
   height: 100px;
   width: 100px;
 }
 
+/* Buttons --------------------------------------------------------------------------*/
+
 .btn {
-  background: -webkit-gradient(linear, left top, left bottom, color-stop(0.05, #21edea), color-stop(1, #16759e));
-  background: -moz-linear-gradient(center top, #21edea 5%, #16759e 100%);
-  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#21edea', endColorstr='#16759e');
-  background-color: #21edea;
-  -webkit-border-top-left-radius: 30px;
-  -moz-border-radius-topleft: 30px;
-  border-top-left-radius: 30px;
-  -webkit-border-top-right-radius: 30px;
-  -moz-border-radius-topright: 30px;
-  border-top-right-radius: 30px;
-  -webkit-border-bottom-right-radius: 30px;
-  -moz-border-radius-bottomright: 30px;
-  border-bottom-right-radius: 30px;
-  -webkit-border-bottom-left-radius: 30px;
-  -moz-border-radius-bottomleft: 30px;
-  border-bottom-left-radius: 30px;
-  text-indent: 0;
-  border: 2px solid #000000;
   display: inline-block;
+  height: 38px;
+  line-height: 39px;
+  width: 130px;
+  margin: 10px 30px;
+  border: 2px solid #000000;
+  border-radius: 30px;
   color: #ffffff;
   font-family: arial;
-  font-size: 15px;
+  font-size: 13.5px;
   font-weight: bold;
-  font-style: normal;
-  height: 39px;
-  line-height: 39px;
-  width: 140px;
   text-decoration: none;
   text-align: center;
+}
+.btn1 {
+  display: inline-block;
+  height: 38px;
+  line-height: 39px;
+  width: 90px;
+  margin: 10px 30px;
+  border: 2px solid #000000;
+  border-radius: 30px;
+  color: #ffffff;
+  font-family: arial;
+  font-size: 13.5px;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn {
+  background-color: #21edea;
+  background-image: linear-gradient(to bottom, #21edea 5%, #16759e 100%);
 }
 
 .btn:hover {
   color: #000000;
-  background: -webkit-gradient(linear, left top, left bottom, color-stop(0.05, #16759e), color-stop(1, #21edea));
-  background: -moz-linear-gradient(center top, #16759e 5%, #21edea 100%);
-  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#16759e', endColorstr='#21edea');
   background-color: #16759e;
+  background-image: linear-gradient(to bottom, #16759e 5%, #21edea 100%);
 }
-
-.btn:active {
-  position: relative;
-  top: 1px;
-}
-
 
 .btn1 {
-  background: -webkit-gradient(linear, left top, left bottom, color-stop(0.05, #bdf919), color-stop(1, #47bc03));
-  background: -moz-linear-gradient(center top, #42f95d 5%, #5aad02 100%);
-  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#21edea', endColorstr='#16759e');
-  background-color: #9af815;
-  -webkit-border-top-left-radius: 30px;
-  -moz-border-radius-topleft: 30px;
-  border-top-left-radius: 30px;
-  -webkit-border-top-right-radius: 30px;
-  -moz-border-radius-topright: 30px;
-  border-top-right-radius: 30px;
-  -webkit-border-bottom-right-radius: 30px;
-  -moz-border-radius-bottomright: 30px;
-  border-bottom-right-radius: 30px;
-  -webkit-border-bottom-left-radius: 30px;
-  -moz-border-radius-bottomleft: 30px;
-  border-bottom-left-radius: 30px;
-  text-indent: 0;
-  border: 2px solid #000000;
-  display: inline-block;
-  color: #ffffff;
-  font-family: arial;
-  font-size: 15px;
-  font-weight: bold;
-  font-style: normal;
-  height: 39px;
-  line-height: 39px;
-  width: 140px;
-  text-decoration: none;
-  text-align: center;
+  display: block; /* sits on its own line under the paper title */
+  margin: 10px 30px;
+  background-color: #469c00;
+  background-image: linear-gradient(to bottom, #e2f34a 5%, #07be97 100%);
 }
 
 .btn1:hover {
   color: #000000;
-  background: -webkit-gradient(linear, left top, left bottom, color-stop(0.05, #940303), color-stop(1, #fd2a2a));
-  background: -moz-linear-gradient(center top, #16759e 5%, #21edea 100%);
-  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#16759e', endColorstr='#21edea');
-  background-color: #7dc616;
+  background-color: #a4ff80;
+  background-image: linear-gradient(to bottom, #c6e76c 5%, #97fff6 100%);
 }
 
+.btn:active,
 .btn1:active {
   position: relative;
   top: 1px;
@@ -389,19 +391,43 @@ a:hover {
   padding: 20px 0 5px;
 }
 
-.facebook {
-  height: 30px;
-  width: 30px;
+.footer-link {
+  margin: 10px 30px;
 }
 
-.github {
-  height: 30px;
-  width: 30px;
-}
-
+.facebook,
+.github,
 .linkedin {
   height: 30px;
   width: 30px;
+}
+
+/* Line up the footer icons and the CV square on the same centre line */
+.footer-link,
+.footer-link img {
+  vertical-align: middle;
+}
+
+/* Small square "CV" button, same size as the LinkedIn icon */
+.cv-badge {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  border-radius: 4px;
+  background-color: #0a66c2;
+  color: #ffffff;
+  font-family: arial, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+
+.cv-badge:hover {
+  color: #ffffff;
+  background-color: #b54900;
+  opacity: 100%;
 }
 
 .copyright {
@@ -409,7 +435,7 @@ a:hover {
   font-family: 'Times New Roman', Times, serif;
   padding: 0;
   line-height: 1;
-  margin-top: 50px;
+  margin-top: 18px;
 }
 
 .copyright1 {
@@ -417,6 +443,112 @@ a:hover {
   font-family: 'Courier Prime', monospace;
   line-height: 1;
   font-size: 0.8rem;
+}
+
+/* Effects (driven by js/effects.js) ------------------------------------------------*/
+
+/* Cursor swarm: full-screen layer that never blocks clicks */
+.cursor-swarm {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference; /* dots show black on light backgrounds, light on dark ones */
+}
+
+/* Scroll reveal: the short transition smooths out the scroll-driven fade/zoom */
+.reveal {
+  transition: opacity 0.35s ease-out, transform 0.35s ease-out;
+  will-change: opacity, transform;
+  transform-origin: center center;
+}
+
+/* Responsive: tablets ----------------------------------------------------------------*/
+
+@media (max-width: 1100px) {
+  .topnav {
+    justify-content: center;
+  }
+
+  .tm {
+    padding: 7px 10px;
+  }
+
+  .topnav a {
+    margin: 6px 12px;
+  }
+
+  .skill-row {
+    width: 85%;
+  }
+
+  .name2,
+  .bio {
+    width: 85%;
+  }
+
+  .bio2,
+  .bio3 {
+    width: 80%;
+  }
+}
+
+/* Responsive: phones -----------------------------------------------------------------*/
+
+@media (max-width: 700px) {
+  .topnav a {
+    margin: 4px 6px;
+    font-size: 14px;
+  }
+
+  .name {
+    font-size: 2.4rem;
+  }
+
+  .name2 {
+    font-size: 1.6rem;
+  }
+
+  .bio {
+    font-size: 1.15rem;
+    width: 92%;
+  }
+
+  .bio2,
+  .bio3 {
+    width: 90%;
+    font-size: 1.1rem;
+  }
+
+  .skill-row {
+    width: 90%;
+  }
+
+  /* Stack section images above the text instead of floating beside it */
+  .edu1,
+  .edu2,
+  .web,
+  .web2,
+  .hob,
+  .proj,
+  .float-left,
+  .float-right {
+    float: none;
+    display: block;
+    width: 70%;
+    height: auto;
+    margin: 0 auto 10px auto;
+  }
+
+  .skill-row ul {
+    padding-left: 20px;
+  }
+
+  .footer-link {
+    margin: 10px 15px;
+  }
 }
 
 /*----------------------------------------------------------------------------------*/
